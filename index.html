@@ -46,8 +46,6 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 #rv{position:fixed;inset:0;background:#222;z-index:0;isolation:isolate}
 #rvPano{position:absolute;inset:0}
-#rvPano iframe{width:100%;height:100%;border:0;display:block}
-#rvAlt{position:absolute;left:.6em;top:5.8em;z-index:4;font-size:.85em}
 #rvMap{position:absolute;right:.6em;top:.6em;width:clamp(120px,24vw,250px);aspect-ratio:22/15;border:2.5px solid var(--line);border-radius:.6em;overflow:hidden;z-index:3}
 #rvInfo{position:absolute;left:50%;bottom:1em;transform:translateX(-50%);background:rgba(43,38,32,.86);color:#fff;border-radius:1em;padding:.5em 1.1em;max-width:86vw;text-align:center;font-family:'Jua',sans-serif;z-index:3;pointer-events:none}
 #rvGo{position:absolute;left:50%;bottom:4.2em;transform:translateX(-50%);z-index:4;font-size:1.3em;animation:pop .6s}
@@ -150,7 +148,7 @@ body.rvOn #joy,body.rvOn #labels{display:none}
 <div id="labels"></div>
 <div id="joy"></div>
 <div id="joyB"><div id="joyK"></div></div>
-<div id="rv" hidden><div id="rvPano"></div><div id="rvMap"></div><div id="rvInfo"></div><button class="btn" id="rvGo" type="button" hidden></button><button class="hb" id="rvAlt" type="button" hidden>사진이 안 보이면 3D 거리로 걷기</button></div>
+<div id="rv" hidden><div id="rvPano"></div><div id="rvMap"></div><div id="rvInfo"></div><button class="btn" id="rvGo" type="button" hidden></button></div>
 
 <div id="hud" hidden>
   <div id="task"><b>할 일</b><span id="taskTx"></span></div>
