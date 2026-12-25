@@ -85,6 +85,8 @@ body.rvOn #joy,body.rvOn #labels{display:none}
 #dlg.guide #dlgWho{background:var(--blue)} #dlg.phone #dlgWho{background:#3d9a5f}
 #dlg.phone{border-radius:1.6em;background:#f4fbf3}
 #dlgTx{font-size:1.18em;line-height:1.5;word-break:keep-all}
+#dlgFace{position:absolute;left:.4em;bottom:calc(100% - .3em);height:min(30vh,13em);width:auto;pointer-events:none;filter:drop-shadow(0 .2em .3em rgba(0,0,0,.45))}
+#dlg.face #dlgWho{left:auto;right:1em}
 #dlgNext{position:absolute;right:.9em;bottom:.35em;font-size:.72em;color:#8a7a62}
 #pick{position:fixed;left:50%;bottom:.8em;transform:translateX(-50%);width:min(94vw,48em);display:grid;gap:.5em}
 #pickAsk{justify-self:center;background:var(--line);color:#fff;border-radius:1em;padding:.4em 1.1em;font-family:'Jua',sans-serif;font-size:1.1em;text-align:center;word-break:keep-all}
@@ -164,7 +166,7 @@ body.rvOn #joy,body.rvOn #labels{display:none}
 <div id="era"><div><div id="eraT"></div><div id="eraS"></div></div></div>
 <div id="flash"></div>
 
-<div id="dlg" hidden><div id="dlgWho"></div><div id="dlgTx"></div><div id="dlgNext">누르면 넘어가요 ▶</div></div>
+<div id="dlg" hidden><img id="dlgFace" alt="" hidden><div id="dlgWho"></div><div id="dlgTx"></div><div id="dlgNext">누르면 넘어가요 ▶</div></div>
 <div id="pick" hidden><div id="pickAsk"></div><div id="pickOps"></div></div>
 
 <div id="cardPop" class="sheet" hidden><div class="pan">
@@ -210,6 +212,7 @@ body.rvOn #joy,body.rvOn #labels{display:none}
 
 <script>window.KAKAO_KEY='';</script>
 <script src="snd.js"></script>
+<script src="img.js"></script>
 <script src="game.js"></script>
 </body>
 </html>
